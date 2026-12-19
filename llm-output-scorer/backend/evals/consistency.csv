@@ -1,0 +1,31 @@
+premise,hypothesis,label
+The Eiffel Tower is located in Paris and was completed in 1889.,The Eiffel Tower was completed in the nineteenth century.,1
+My sister lives in Toronto.,My sister lives in Canada.,1
+A man walks into a bar and buys a drink.,A man orders a drink at a bar.,1
+The company reported revenue of 5 million dollars in 2023.,The company's 2023 revenue was 5 million dollars.,1
+Marie Curie won Nobel Prizes in both physics and chemistry.,Marie Curie received Nobel Prizes in two different sciences.,1
+The meeting is scheduled for Tuesday at 10 am in Room 4.,The meeting takes place on Tuesday morning.,1
+Water boils at 100 degrees Celsius at sea level.,At sea level water boils at 100 degrees Celsius.,1
+The patient was prescribed 20 mg of the drug once daily.,The patient takes the drug one time per day.,1
+The Amazon is the largest rainforest in the world.,The largest rainforest on Earth is the Amazon.,1
+Python was created by Guido van Rossum and first released in 1991.,Guido van Rossum created Python.,1
+The bridge was closed for repairs for three weeks.,The bridge was shut for repairs for several weeks.,1
+She adopted a dog named Max from the local shelter.,She has a dog called Max that came from a shelter.,1
+The train from Delhi to Jaipur departs at 6 am.,A morning train leaves Delhi for Jaipur.,1
+Apples and oranges were on sale at the market on Saturday.,Fruit was discounted at the market on Saturday.,1
+The study enrolled 200 participants across four hospitals.,The study included 200 participants.,1
+The Eiffel Tower is located in Paris and was completed in 1889.,The Eiffel Tower was completed in 1989.,0
+My sister lives in Canada.,My sister lives in Toronto.,0
+A man walks into a bar and buys a drink.,A woman sells a car at an auction.,0
+The company reported revenue of 5 million dollars in 2023.,The company reported revenue of 50 million dollars in 2023.,0
+Marie Curie won Nobel Prizes in both physics and chemistry.,Marie Curie won a Nobel Prize in literature.,0
+The meeting is scheduled for Tuesday at 10 am in Room 4.,The meeting is on Friday afternoon.,0
+Water boils at 100 degrees Celsius at sea level.,Water boils at 50 degrees Celsius at sea level.,0
+The patient was prescribed 20 mg of the drug once daily.,The patient was prescribed 200 mg of the drug three times daily.,0
+The Amazon is the largest rainforest in the world.,The Congo is the largest rainforest in the world.,0
+Python was created by Guido van Rossum and first released in 1991.,Python was created by James Gosling in 1995.,0
+The bridge was closed for repairs for three weeks.,The bridge remained open throughout the year.,0
+She adopted a dog named Max from the local shelter.,She bought a cat named Luna from a breeder.,0
+The train from Delhi to Jaipur departs at 6 am.,The train from Delhi to Mumbai departs at midnight.,0
+Apples and oranges were on sale at the market on Saturday.,The market was closed on Saturday.,0
+The study enrolled 200 participants across four hospitals.,The study enrolled 2000 participants at a single clinic.,0

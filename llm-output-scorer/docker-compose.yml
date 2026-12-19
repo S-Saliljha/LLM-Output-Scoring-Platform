@@ -1,0 +1,39 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      MODEL_BACKEND: ${MODEL_BACKEND:-hf}          # "fake" = no model download, demo numbers only
+      ENABLED_SCORERS: ${ENABLED_SCORERS:-vectara,toxicity}
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-60}
+      TRUST_FORWARDED_FOR: "true"                   # safe only because nginx overwrites the header
+      CORS_ORIGINS: http://localhost:8080
+    ports:
+      - "127.0.0.1:8000:8000"                       # API docs at http://localhost:8000/docs
+    volumes:
+      - scorer-data:/data                           # SQLite database
+      - hf-cache:/models                            # downloaded model weights
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # Optional: docker compose --profile monitoring up
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    profiles: ["monitoring"]
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    depends_on:
+      - backend
+
+volumes:
+  scorer-data:
+  hf-cache:

@@ -1,0 +1,3 @@
+# Needed only for MODEL_BACKEND=hf (real models). Tests and the fake backend do not need these.
+torch>=2.2
+transformers>=4.40
